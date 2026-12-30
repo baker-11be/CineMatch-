@@ -1,0 +1,12 @@
+name: true_salvation_church
+description: True Salvation Church mobile application
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.14.1
+flutter:
+  uses-material-design: true
